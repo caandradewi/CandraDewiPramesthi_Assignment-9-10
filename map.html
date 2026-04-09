@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROUTR | Map</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>ROUTR</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="map.html">Map</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <p class="eyebrow">Map</p>
+            <h1>Map and Workflow</h1>
+            <p class="hero-text">
+                This page presents the ROUTR project pipeline, spatial workflow, and a simple
+                OpenStreetMap preview to illustrate the routing concept.
+            </p>
+
+            <div class="button-group">
+                <a href="index.html" class="btn btn-secondary">Back to Home</a>
+                <a href="about.html" class="btn btn-primary">About Project</a>
+            </div>
+        </section>
+
+        <section class="split-section">
+            <div class="split-card">
+                <p class="section-label">Pipeline</p>
+                <h3>Project Pipeline</h3>
+                <img src="images/pipeline.png" alt="Pipeline">
+                <p>
+                    The ROUTR workflow begins with spatial input data, continues through clustering
+                    and routing analysis, and ends with route recommendation output.
+                </p>
+            </div>
+
+            <div class="split-card">
+                <p class="section-label">Workflow</p>
+                <h3>Project Workflow</h3>
+                <ol>
+                    <li>Collect point of interest and route network data</li>
+                    <li>Prepare and integrate the spatial input</li>
+                    <li>Perform clustering analysis</li>
+                    <li>Run routing analysis for connected locations</li>
+                    <li>Generate route recommendations</li>
+                </ol>
+
+                <div class="button-group">
+                    <a href="#" class="btn btn-primary">Analyze Route</a>
+                    <a href="index.html" class="btn btn-secondary">Home</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-label">Preview</p>
+            <h3>OpenStreetMap Preview</h3>
+            <p>
+                The embedded map below provides a simple base map preview that supports the visual
+                explanation of the ROUTR routing concept.
+            </p>
+
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html"
+                height="420"
+                loading="lazy">
+            </iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ROUTR | Final Project by Candra Dewi Pramesthi</p>
+    </footer>
+
+</body>
+</html>
